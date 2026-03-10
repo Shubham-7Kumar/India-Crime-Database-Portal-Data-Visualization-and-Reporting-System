@@ -1,4 +1,4 @@
-# India Crime Database Portal: Interactive Data Visualization and Reporting System
+# IndiaCrime Database Portal: Interactive Data Visualization and Reporting System
 
 ## 📌 Project Overview
 The **India Crime Database Portal** is a full-stack web application designed to transform complex, high-dimensional crime statistics into actionable visual intelligence. Built with a **Python Flask** backend and a dynamic **JavaScript** frontend, the portal provides a dual-interface for the public to explore crime patterns and for administrators to manage incident records securely.
@@ -51,5 +51,6 @@ The project follows a **Client-Server Architecture** where the frontend acts as 
     POST /api/submit-report: Submits a new crime incident to the JSON database.
 
     GET /api/export-csv: Generates and downloads a CSV file of all reports.
+
 
     DELETE /api/delete-report/<id>: Removes a specific incident from the database.
